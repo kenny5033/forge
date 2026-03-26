@@ -1,0 +1,8 @@
+forge/node_modules
+forge/.svelte_kit
+forge/build
+forge/.vscode
+forge/.git
+forge/.gitignore
+forge/.env
+forge/.env.*
