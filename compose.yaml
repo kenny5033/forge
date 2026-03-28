@@ -1,0 +1,24 @@
+services:
+  api:
+    build: api/
+    ports: 
+      - "8001:8000"
+    networks:
+      - forge-net
+    environment:
+      - DATABASE_URL=sqlite:///forge.db
+    volumes:
+      - ./api/*/:/app/*/
+  client:
+    build: client/
+    ports: 
+      - "8002:8000"
+    networks:
+      - forge-net
+    environment:
+      - API_URI=http://api:8000
+    volumes:
+      - ./client/forge/src:/app/src
+
+networks:
+  forge-net:
