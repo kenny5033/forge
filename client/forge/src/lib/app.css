@@ -5,3 +5,8 @@
   --ash: #6B6B6B;
   --go-greeen: #22C66A;
 }
+
+body {
+  background-color: var(--carbon);
+  color: var(--off-white);
+}
